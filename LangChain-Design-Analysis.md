@@ -1,4 +1,4 @@
-> The purpose of this doc is to learn from LangChain to design the simplified version for `acmd`.
+> The purpose of this doc is to learn from LangChain to decide which modules to be used in `acmd`.
 
 # LangChain Overall View
 
